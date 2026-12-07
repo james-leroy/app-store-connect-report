@@ -1,0 +1,22 @@
+# Secrets: never commit credentials or keys.
+.env
+.env.*
+!.env.example
+*.p8
+*.pem
+
+# Generated reports contain real app and sales data.
+output/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS and editors
+.DS_Store
+*.log
+.idea/
+.vscode/
+*.swp
+*~
